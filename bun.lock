@@ -19,7 +19,7 @@
     "google/diarization": {
       "name": "google-diarization",
       "dependencies": {
-        "@google/genai": "2.31.0",
+        "@google/genai": "2.32.0",
       },
       "devDependencies": {
         "@types/bun": "latest",
@@ -31,7 +31,7 @@
     "google/embedding": {
       "name": "google-embedding",
       "dependencies": {
-        "@google/genai": "2.31.0",
+        "@google/genai": "2.32.0",
         "@lancedb/lancedb": "0.42.0",
       },
       "devDependencies": {
@@ -44,7 +44,7 @@
     "google/image": {
       "name": "google-image",
       "dependencies": {
-        "@google/genai": "2.31.0",
+        "@google/genai": "2.32.0",
       },
       "devDependencies": {
         "@types/bun": "latest",
@@ -56,7 +56,7 @@
     "google/transcription": {
       "name": "google-transcription",
       "dependencies": {
-        "@google/genai": "2.31.0",
+        "@google/genai": "2.32.0",
       },
       "devDependencies": {
         "@types/bun": "latest",
@@ -68,7 +68,7 @@
     "google/tts": {
       "name": "google-tts",
       "dependencies": {
-        "@google/genai": "2.31.0",
+        "@google/genai": "2.32.0",
       },
       "devDependencies": {
         "@types/bun": "latest",
@@ -80,7 +80,7 @@
     "google/video": {
       "name": "google-video",
       "dependencies": {
-        "@google/genai": "2.31.0",
+        "@google/genai": "2.32.0",
       },
       "devDependencies": {
         "@types/bun": "latest",
@@ -141,7 +141,7 @@
   "packages": {
     "@emnapi/runtime": ["@emnapi/runtime@1.11.3", "", { "dependencies": { "tslib": "^2.4.0" } }, "sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA=="],
 
-    "@google/genai": ["@google/genai@2.31.0", "", { "dependencies": { "google-auth-library": "^10.3.0", "p-retry": "^4.6.2", "protobufjs": "^7.5.4", "ws": "^8.18.0" }, "peerDependencies": { "@modelcontextprotocol/sdk": "^1.25.2" }, "optionalPeers": ["@modelcontextprotocol/sdk"], "hasInstallScript": true }, "sha512-u1fw0qEiuWwNcjZixJFRfQF0awQnHb/rBBQUeiYGF+nmTXQCvcgpR2UMhKU9KNdnZdYhahY5jwS6nJ2V2tGtDA=="],
+    "@google/genai": ["@google/genai@2.32.0", "", { "dependencies": { "google-auth-library": "^10.3.0", "p-retry": "^4.6.2", "protobufjs": "^7.5.4", "ws": "^8.18.0" }, "peerDependencies": { "@modelcontextprotocol/sdk": "^1.25.2" }, "optionalPeers": ["@modelcontextprotocol/sdk"], "hasInstallScript": true }, "sha512-60c79uXpR0a47bmGqDxbXEBuQUalNmwo5mx5kqb91jIW4FoqpsLSt86DeVhRhtH5+s/16Wqxt3sXzFQn2U1OHQ=="],
 
     "@huggingface/jinja": ["@huggingface/jinja@0.5.13", "", {}, "sha512-jM17MqFily1iyT/1LD3r5w8/CZiyapVB0+7vOw48PfVtzyKsXStmHE4jVTyDAD05Tqv3un1xrS9ILUU1ugQAYQ=="],
 
