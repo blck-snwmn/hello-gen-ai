@@ -32,7 +32,7 @@
       "name": "google-embedding",
       "dependencies": {
         "@google/genai": "2.32.0",
-        "@lancedb/lancedb": "0.42.0",
+        "@lancedb/lancedb": "0.42.1",
       },
       "devDependencies": {
         "@types/bun": "latest",
@@ -205,21 +205,21 @@
 
     "@isaacs/cliui": ["@isaacs/cliui@8.0.2", "", { "dependencies": { "string-width": "^5.1.2", "string-width-cjs": "npm:string-width@^4.2.0", "strip-ansi": "^7.0.1", "strip-ansi-cjs": "npm:strip-ansi@^6.0.1", "wrap-ansi": "^8.1.0", "wrap-ansi-cjs": "npm:wrap-ansi@^7.0.0" } }, "sha512-O8jcjabXaleOG9DQ0+ARXWZBTfnP4WNAqzuiJK7ll44AmxGKv/J2M4TPjxjY3znBCfvBXFzucm1twdyFybFqEA=="],
 
-    "@lancedb/lancedb": ["@lancedb/lancedb@0.42.0", "", { "dependencies": { "@opentelemetry/api": "^1.9.0", "reflect-metadata": "^0.2.2" }, "optionalDependencies": { "@huggingface/transformers": "4.3.2", "@lancedb/lancedb-darwin-arm64": "0.42.0", "@lancedb/lancedb-linux-arm64-gnu": "0.42.0", "@lancedb/lancedb-linux-arm64-musl": "0.42.0", "@lancedb/lancedb-linux-x64-gnu": "0.42.0", "@lancedb/lancedb-linux-x64-musl": "0.42.0", "@lancedb/lancedb-win32-arm64-msvc": "0.42.0", "@lancedb/lancedb-win32-x64-msvc": "0.42.0", "openai": "4.29.2" }, "peerDependencies": { "@types/node": ">=22", "apache-arrow": ">=15.0.0 <22.0.0" }, "optionalPeers": ["@types/node"], "os": [ "linux", "win32", "darwin", ], "cpu": [ "x64", "arm64", ] }, "sha512-VZNvC6lVMTpo7Ck03lFwa7jTAIzowevxd9Ar8ndLXz3M0dVkSt5wrlPswUP9te2O9jJol+DzcEk/+gw/yIa/Pw=="],
+    "@lancedb/lancedb": ["@lancedb/lancedb@0.42.1", "", { "dependencies": { "@opentelemetry/api": "^1.9.0", "reflect-metadata": "^0.2.2" }, "optionalDependencies": { "@huggingface/transformers": "4.3.2", "@lancedb/lancedb-darwin-arm64": "0.42.1", "@lancedb/lancedb-linux-arm64-gnu": "0.42.1", "@lancedb/lancedb-linux-arm64-musl": "0.42.1", "@lancedb/lancedb-linux-x64-gnu": "0.42.1", "@lancedb/lancedb-linux-x64-musl": "0.42.1", "@lancedb/lancedb-win32-arm64-msvc": "0.42.1", "@lancedb/lancedb-win32-x64-msvc": "0.42.1", "openai": "4.29.2" }, "peerDependencies": { "@types/node": ">=22", "apache-arrow": ">=15.0.0 <22.0.0" }, "optionalPeers": ["@types/node"], "os": [ "linux", "win32", "darwin", ], "cpu": [ "x64", "arm64", ] }, "sha512-hFb4eeZiN9Gh/CMaHP2AvYArI4mraABMOm9soO8x26ALT5YGinttnu5TiTvQZ0KSzzg7ddMFh6tmjqvIduJMJg=="],
 
-    "@lancedb/lancedb-darwin-arm64": ["@lancedb/lancedb-darwin-arm64@0.42.0", "", { "os": "darwin", "cpu": "arm64" }, "sha512-CXI0JWgd+6gvRg94t1M9q/VuN2ROxp1xMMK7UoXWrN3cDCy2HhO98Pksr3MlQiBZLacWo80ocZdqt4ZLLo0Z6Q=="],
+    "@lancedb/lancedb-darwin-arm64": ["@lancedb/lancedb-darwin-arm64@0.42.1", "", { "os": "darwin", "cpu": "arm64" }, "sha512-kP7g9vMPfGsCmmE5chX+3Q+PVguO+VErUi0tVqVXIprv06AbDmF4S8qvyLXDnOAcT7xLuRzVKnAfO/EuU6N3yg=="],
 
-    "@lancedb/lancedb-linux-arm64-gnu": ["@lancedb/lancedb-linux-arm64-gnu@0.42.0", "", { "os": "linux", "cpu": "arm64", "libc": "glibc" }, "sha512-HLJ2j+mFT3sg05h4cQMxCuoqTgeOTdUd38KvZKZTUXQYV8pfaH17IRp/fkn6Nr6Vfaz2SebhXDvZPXZD1UxEIQ=="],
+    "@lancedb/lancedb-linux-arm64-gnu": ["@lancedb/lancedb-linux-arm64-gnu@0.42.1", "", { "os": "linux", "cpu": "arm64", "libc": "glibc" }, "sha512-ZVUjHek0BnaY1QuwIzWWD+MPNHdMu9u3au44m8mLp5B/iiV1ZEB/rw4C//Eunp6emrCg2HN0VjehVNcz/Mna4g=="],
 
-    "@lancedb/lancedb-linux-arm64-musl": ["@lancedb/lancedb-linux-arm64-musl@0.42.0", "", { "os": "linux", "cpu": "arm64", "libc": "musl" }, "sha512-g9N9mGqRks2wZ1cSXi0RXk9kiQrOkUE6TWH+AfkMWeEmOLZ+jS5bNyJpqE/+kDDyI1GdEMpEv28Jgk1gaQGirA=="],
+    "@lancedb/lancedb-linux-arm64-musl": ["@lancedb/lancedb-linux-arm64-musl@0.42.1", "", { "os": "linux", "cpu": "arm64", "libc": "musl" }, "sha512-rWBNw8sSqXyY78TVfoU7bzVXZWrISLjNsDhsPf/urDnQWZfO6KAjv7TZf2t04v7rnnuOekO8dTr3Q5UFZsVlAw=="],
 
-    "@lancedb/lancedb-linux-x64-gnu": ["@lancedb/lancedb-linux-x64-gnu@0.42.0", "", { "os": "linux", "cpu": "x64", "libc": "glibc" }, "sha512-WSQkxwpBMEQJInCk9+5wGnRGLwj8jFCph+u1EQXghgARRbYhWMyp763MgEIiSYS1c4aK+Adrw7CeAoAoaglgBQ=="],
+    "@lancedb/lancedb-linux-x64-gnu": ["@lancedb/lancedb-linux-x64-gnu@0.42.1", "", { "os": "linux", "cpu": "x64", "libc": "glibc" }, "sha512-sVnv0hLQycNJIVfdqrPT3nDDlR5TJswHzOPrxMTW4NCN6sd4OSLRC7HwM8IE2ZIZF+vG1ath2FewC3L3z44jCw=="],
 
-    "@lancedb/lancedb-linux-x64-musl": ["@lancedb/lancedb-linux-x64-musl@0.42.0", "", { "os": "linux", "cpu": "x64", "libc": "musl" }, "sha512-ww4VV/g64gxOkEhCxwz/6zg0FFLvQ//U2EX7dJ0yRgDOyDorailv2PBOMrHQicFsVxadl81rGm430IbK856+Iw=="],
+    "@lancedb/lancedb-linux-x64-musl": ["@lancedb/lancedb-linux-x64-musl@0.42.1", "", { "os": "linux", "cpu": "x64", "libc": "musl" }, "sha512-VzsxdqabKPG3+nEwUfFlZ/lWTIXS5aHENGFfiwWVn82u72sPDUjepDWaGMnbhc4UCmyhyQWReCWiq4dDaozXlA=="],
 
-    "@lancedb/lancedb-win32-arm64-msvc": ["@lancedb/lancedb-win32-arm64-msvc@0.42.0", "", { "os": "win32", "cpu": "arm64" }, "sha512-iQ46dmOb0ybjIUtmXC0EbosBQ2/t6gr+S/uTjq8Wvzb9LprqJmtn4Pb0PoL9XrNj8gHMo+uNSc3jWAH8usp4yg=="],
+    "@lancedb/lancedb-win32-arm64-msvc": ["@lancedb/lancedb-win32-arm64-msvc@0.42.1", "", { "os": "win32", "cpu": "arm64" }, "sha512-njd4+uy9cnKVV2UHSckX+Dy7MFfBvedouqvNAQxpalnbqWQM3emsnm8n6x6zAZl/CwzQpI8scnF23a9hkbK1pQ=="],
 
-    "@lancedb/lancedb-win32-x64-msvc": ["@lancedb/lancedb-win32-x64-msvc@0.42.0", "", { "os": "win32", "cpu": "x64" }, "sha512-dO4ULX3SHw7JjIrBhJZL4LxIlRCgEaykVTGEAVkWoXUl8dN2dhHMREYlDUgB41TiO/oZvsvZvz9fhyEMP9tvKw=="],
+    "@lancedb/lancedb-win32-x64-msvc": ["@lancedb/lancedb-win32-x64-msvc@0.42.1", "", { "os": "win32", "cpu": "x64" }, "sha512-ybZGzQdulF/vZ6Vt34f6ovgyLaEZ9wsCSWJRTLGG8ukbgcOg311mGpRjcJ0RK7KEeZ//+93Tr8XZPc7EDCK9Tg=="],
 
     "@opentelemetry/api": ["@opentelemetry/api@1.9.1", "", {}, "sha512-gLyJlPHPZYdAk1JENA9LeHejZe1Ti77/pTeFm/nMXmQH/HFZlcS/O2XJB+L8fkbrNSqhdtlvjBVjxwUYanNH5Q=="],
 
